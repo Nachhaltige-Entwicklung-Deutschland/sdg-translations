@@ -6,7 +6,10 @@ instructions: Click on each goal for the indicators of the German Sustainable De
 download_all: ""
 zip_file: ZIP file
 intro_title: 17 goals to transform our world
-joint_action_text: The Federal Statistical Office is part of the <a href="https://dns-indicators.de/joint_action">Joint Action
+joint_action_text: The Federal Statistical Office is part of the <a href="https://dns-indikatoren.de/en/joint_action">Joint Action
   for Sustainable Development</a>, an open platform for all those who are committed to a sustainable society.
 strategy_text: Information on the "German Sustainable Development Strategy" can be
-  found <a href="https://dns-indicators.de/strategy/dns/">here</a>.
+  found <a href="https://dns-indikatoren.de/en/strategy/dns/">here</a>.
+dns_column: Information on the German Sustainable Development Strategy can be found at <a href="https://www.bundesregierung.de/breg-en/news/german-sustainability-strategy-2025-2403776" target="_blank">bundesregierung.de/breg-en/news</a>.
+sdg_column: Information on the 2030 Agenda and the latest data for Germany on the SDG indicators can be found at <a href="https://sdg-indicators.de" target="_blank">sdg-indicators.de</a>.
+byg_column: Information on the UN Expert Group’s ‘Beyond GDP’ initiative and the latest data on the proposed indicators can be found at <a href="https://beyond-gdp.de/en" target="_blank">beyond-gdp.de</a>.

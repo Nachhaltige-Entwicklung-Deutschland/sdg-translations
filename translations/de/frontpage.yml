@@ -5,4 +5,8 @@ download_all: ""
 zip_file: ZIP file
 intro_title: 17 Ziele zur Umgestaltung unserer Welt
 joint_action_text: Das Statistische Bundesamt ist Teil des <a href="https://dns-indikatoren.de/joint_action">Gemeinschaftswerks Nachhaltigkeit</a>, einer offenen Plattform für alle, die sich für eine nachhaltige Gesellschaft einsetzen.
-strategy_text: Informationen zur <i>Deutschen Nachhaltigkeitsstrategie</i> finden Sie unter <i>Strategie</i> / <i>Deutsche Nachhaltigkeitsstrategie</i>.
+strategy_text: Informationen zur „Deutschen Nachhaltigkeitsstrategie“ finden
+ Sie <a href="https://dns-indikatoren.de/strategy/dns/">hier</a>.
+dns_column: Informationen zur Deutschen Nachhaltigkeitsstrategie finden Sie unter <a href="https://www.bundesregierung.de/breg-de/aktuelles/deutsche-nachhaltigkeitsstrategie-2025-2332540" target="_blank">bundesregierung.de/breg-de/aktuelles/</a>.
+sdg_column: Informationen zur Agenda 2030 sowie aktuelle Daten für Deutschland zu den SDG-Indikatoren finden Sie unter <a href="https://sdg-indikatoren.de" target="_blank">sdg-indikatoren.de</a>.
+byg_column: Informationen zur Beyond-GDP-Initiative der UN-Expertengruppe sowie aktuelle Daten zu den vorgeschlagen Indikatoren finden Sie unter <a href="https://beyond-gdp.de" target="_blank">beyond-gdp.de</a>.
